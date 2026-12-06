@@ -82,10 +82,10 @@ ol{{margin:0;padding-left:1.3em;display:flex;flex-direction:column;gap:8px}}
 .empty{{color:var(--muted);font-size:13px;margin:0}}
 .note{{color:var(--muted);font-size:12px;margin:0}}
 </style></head><body><div class="wrap">
-<div><p class="eyebrow">한국 경쟁사 브랜드 캠페인 주간 동향</p><h1>{e(d["weekLabel"])}</h1></div>
+<div><p class="eyebrow">한국타이어 국내 경쟁사 브랜드 주간 동향</p><h1>{e(d["weekLabel"])}</h1></div>
 <p class="lede">이번 주 <b>{nb}</b>개 브랜드에서 캠페인·프로모션 <b>{len(rows)}</b>건이 확인됐습니다.</p>
 <section class="card"><h2>📌 이번 주 핵심</h2><ol>{hl}</ol></section>
-<div class="grid2"><section class="card"><h2>📊 브랜드별 캠페인 수</h2>{bars}</section><section class="card"><h2>🗂️ 유형별 캠페인 수</h2>{tbars}</section></div>
+<div class="grid2"><section class="card"><h2>📊 브랜드 별 주간 활동 수</h2>{bars}</section><section class="card"><h2>🗂️ 유형별 활동 수</h2>{tbars}</section></div>
 <section class="card"><h2>📋 브랜드별 캠페인 목록</h2>
 <p class="legend">유형 📣 브랜드 캠페인 · 🏷️ 프로모션 · 🎉 이벤트 · 🤝 파트너십 · 🏁 스폰서십 · 🎨 브랜드 문화 IP · ✨ 신제품 · 🏢 기업 PR &nbsp;|&nbsp; 출처 📰 기사 · 📷 인스타그램 · ▶️ 유튜브 · 📄 보도자료 (누르면 원문이 열립니다)</p>
 <div class="groups">{groups}</div></section>
