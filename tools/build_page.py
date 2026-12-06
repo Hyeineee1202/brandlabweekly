@@ -46,7 +46,7 @@ hl = ''.join('<li>' + e(p) + '</li>' for p in d.get('highlights', []) if p) or '
 page = f'''<!doctype html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<title>경쟁사 캠페인 주간 동향</title>
+<title>한국타이어 국내 경쟁사 브랜드 주간 동향</title>
 <style>
 :root{{--bg:#f7f7f5;--panel:#fff;--fg:#1f1f1f;--muted:#6b6b6b;--line:#e3e3df;--accent:#5b6ee1}}
 @media (prefers-color-scheme:dark){{:root{{--bg:#1b1b1a;--panel:#242423;--fg:#ececea;--muted:#a3a3a0;--line:#3a3a38;--accent:#8b9af0}}}}
@@ -86,7 +86,7 @@ ol{{margin:0;padding-left:1.3em;display:flex;flex-direction:column;gap:8px}}
 <p class="lede">이번 주 <b>{nb}</b>개 브랜드에서 캠페인·프로모션 <b>{len(rows)}</b>건이 확인됐습니다.</p>
 <section class="card"><h2>📌 이번 주 핵심</h2><ol>{hl}</ol></section>
 <div class="grid2"><section class="card"><h2>📊 브랜드 별 주간 활동 수</h2>{bars}</section><section class="card"><h2>🗂️ 유형별 활동 수</h2>{tbars}</section></div>
-<section class="card"><h2>📋 브랜드별 캠페인 목록</h2>
+<section class="card"><h2>📋 브랜드별 세부 목록</h2>
 <p class="legend">유형 📣 브랜드 캠페인 · 🏷️ 프로모션 · 🎉 이벤트 · 🤝 파트너십 · 🏁 스폰서십 · 🎨 브랜드 문화 IP · ✨ 신제품 · 🏢 기업 PR &nbsp;|&nbsp; 출처 📰 기사 · 📷 인스타그램 · ▶️ 유튜브 · 📄 보도자료 (누르면 원문이 열립니다)</p>
 <div class="groups">{groups}</div></section>
 <p class="note">출처: 공개 기사와 브랜드 공식 채널. {e(d.get("updated",""))} 업데이트 · 매주 월요일 오전 자동 갱신 · 사내 공유용 자료입니다.</p>
